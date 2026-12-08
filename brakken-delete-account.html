@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Delete your account - Brakken</title>
+<style>
+  body { margin: 0; background: #08090b; color: #e8e6e1; font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+  .logo { font-weight: 800; letter-spacing: 2px; font-size: 28px; border-bottom: 4px solid #f7b538; display: inline-block; padding-bottom: 2px; }
+  h1 { font-size: 26px; margin: 28px 0 4px; }
+  h2 { font-size: 19px; margin: 28px 0 6px; color: #f7b538; }
+  .dim { color: #9a9890; font-size: 14px; }
+  a { color: #f7b538; }
+  ul, ol { padding-left: 22px; }
+  table { border-collapse: collapse; width: 100%; margin: 8px 0; font-size: 15px; }
+  td, th { border: 1px solid #2a2c30; padding: 8px; text-align: left; vertical-align: top; }
+  th { background: #14161a; }
+  form { background: #121418; border: 1px solid #2a2c30; padding: 18px; margin-top: 12px; }
+  label { display: block; margin: 12px 0 4px; font-weight: 600; }
+  input, select, textarea { width: 100%; box-sizing: border-box; background: #08090b; color: #e8e6e1; border: 1px solid #3a3d42; padding: 10px; font: inherit; }
+  button { margin-top: 16px; background: #f7b538; color: #08090b; border: 0; padding: 12px 22px; font: inherit; font-weight: 700; cursor: pointer; }
+</style></head>
+<body><main><div class="logo">BRAKKEN</div>
+
+<h1>Delete your Brakken account</h1>
+<p class="dim">Brakken by Pluq Arc</p>
+
+<h2>Fastest way: in the game</h2>
+<ol>
+<li>Open Brakken and wait for the lobby.</li>
+<li>Open <b>Settings</b>.</li>
+<li>Under <b>Account</b>, tap <b>Delete account</b> and confirm.</li>
+</ol>
+<p>Your account is deleted at once.</p>
+
+<h2>Without the game: send a request</h2>
+<p>If you can't open the game any more, fill in this form. We delete the account within 30 days and answer you by email.
+We may ask you a question to make sure the account is yours.</p>
+
+<div id="result" style="display:none; padding: 12px 14px; margin: 12px 0; border-left: 4px solid #f7b538; background: #121418;"></div>
+<form method="post" action="https://gees-room-starter.geesroyale.workers.dev/request">
+  <label for="kind">What do you want?</label>
+  <select id="kind" name="kind">
+    <option value="delete">Delete my account</option>
+    <option value="question">Privacy question</option>
+  </select>
+  <label for="name">Your username in the game</label>
+  <input id="name" name="name" maxlength="40" autocomplete="off">
+  <label for="contact">Your email (only to answer you)</label>
+  <input id="contact" name="contact" type="email" maxlength="120" required>
+  <label for="msg">Message (optional)</label>
+  <textarea id="msg" name="msg" rows="4" maxlength="1000"></textarea>
+  <button type="submit">Send</button>
+</form>
+
+<h2>What is deleted</h2>
+<ul>
+<li>Your username (it becomes free for others), account ID and key</li>
+<li>Your Google account link, if you had one</li>
+<li>Your XP / level and account dates</li>
+</ul>
+
+<h2>What is kept</h2>
+<ul>
+<li>Nothing about your account. Voice chat is never saved.</li>
+<li>Room records (with IP address) disappear by themselves after about an hour.</li>
+<li>Match server technical logs are removed after a limited time.</li>
+<li>Your request (email and message) is kept only until we have answered it.</li>
+</ul>
+<p>Full details: <a href="https://pluqarc.github.io/brakken-privacy.html">privacy policy</a>.</p>
+<script>
+  // after sending, the starter comes back here with ?r=<result code>
+  (function () {
+    var msg = {"sent":"Request sent. Thank you. We answer by email, account deletions are done within 30 days.","bad":"The form could not be read. Please try again.","name":"Please write your username.","contact":"Please write an email address so we can answer you.","many":"Too many requests from your connection today. Please try again tomorrow."};
+    var r = new URLSearchParams(location.search).get("r");
+    if (!r || !msg[r]) return;
+    var box = document.getElementById("result");
+    box.textContent = msg[r];
+    box.style.display = "block";
+    if (r !== "sent") box.style.borderLeftColor = "#ff4538";
+    box.scrollIntoView();
+  })();
+</script>
+
+</main></body></html>
