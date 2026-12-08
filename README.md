@@ -27,6 +27,13 @@
 - [Privacy Policy](https://pluqarc.github.io/watersort-privacy.html)
 
 ---
+# Brakken
+
+## Legal Documents
+
+- [Privacy Policy](https://pluqarc.github.io/brakken-privacy.html)
+
+---
 
 
 **Contact:** pluqarc@gmail.com
