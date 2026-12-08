@@ -29,6 +29,9 @@
 ---
 # Brakken
 
+<li><a href="https://pluqarc.github.io/brakken.html">Home</a></li>
+<li><a href="https://pluqarc.github.io/brakken-delete-account.html">Delete Account</a></li>
+
 ## Legal Documents
 
 - [Privacy Policy](https://pluqarc.github.io/brakken-privacy.html)
