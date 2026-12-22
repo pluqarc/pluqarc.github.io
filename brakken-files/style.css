@@ -56,6 +56,10 @@ img { max-width: 100%; display: block; }
 .hero .lead { margin: 14px 0 26px; max-width: 24em; font-size: clamp(20px, 1.8vw, 25px); line-height: 1.35; text-wrap: balance; }
 .hero .state { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; color: var(--dim); }
 
+/* Google's official badge: never recolour / crop it (its see-through border = the free space Google asks for) */
+.badge { display: block; width: 290px; margin: 14px 0 0 -18px; }
+.badge img { width: 100%; height: auto; }
+
 .part { padding-top: clamp(64px, 9vw, 112px); }
 
 /* modes: torn pictures, 4V4 wide on amber (CHOOSE A MODE) */
