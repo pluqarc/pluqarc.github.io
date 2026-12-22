@@ -1,36 +1,49 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Home - Brakken</title>
-<style>
-  body { margin: 0; background: #08090b; color: #e8e6e1; font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-  main { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
-  .logo { font-weight: 800; letter-spacing: 2px; font-size: 28px; border-bottom: 4px solid #f7b538; display: inline-block; padding-bottom: 2px; }
-  h1 { font-size: 26px; margin: 28px 0 4px; }
-  h2 { font-size: 19px; margin: 28px 0 6px; color: #f7b538; }
-  .dim { color: #9a9890; font-size: 14px; }
-  a { color: #f7b538; }
-  ul, ol { padding-left: 22px; }
-  table { border-collapse: collapse; width: 100%; margin: 8px 0; font-size: 15px; }
-  td, th { border: 1px solid #2a2c30; padding: 8px; text-align: left; vertical-align: top; }
-  th { background: #14161a; }
-  form { background: #121418; border: 1px solid #2a2c30; padding: 18px; margin-top: 12px; }
-  label { display: block; margin: 12px 0 4px; font-weight: 600; }
-  input, select, textarea { width: 100%; box-sizing: border-box; background: #08090b; color: #e8e6e1; border: 1px solid #3a3d42; padding: 10px; font: inherit; }
-  button { margin-top: 16px; background: #f7b538; color: #08090b; border: 0; padding: 12px 22px; font: inherit; font-weight: 700; cursor: pointer; }
-</style></head>
-<body><main><div class="logo">BRAKKEN</div>
+<title>Brakken - online shooter for Android</title>
+<meta name="description" content="Brakken is an online third-person shooter for Android, set in a frozen mine. 1V1, 4V4 and private rooms with friends.">
+<meta name="theme-color" content="#05070a">
+<meta property="og:title" content="Brakken - online shooter for Android">
+<meta property="og:description" content="Brakken is an online third-person shooter for Android, set in a frozen mine. 1V1, 4V4 and private rooms with friends.">
+<meta property="og:image" content="https://pluqarc.github.io/brakken-files/hero.jpg">
+<link rel="icon" href="brakken-files/icon.png">
+<link rel="stylesheet" href="brakken-files/style.css">
+</head>
+<body>
+<header class="hero">
+<div class="pic"></div><div class="edge"></div>
+<div class="top"><nav class="nav" aria-label="Pages"><a href="brakken-privacy.html">Privacy</a><a href="brakken-terms.html">Terms</a><a href="brakken-delete-account.html">Delete account</a></nav></div>
+<div class="text">
+<h1>BRAKKEN</h1>
+<p class="lead">An online third-person shooter for Android, set in a frozen mine.</p>
+<p class="state"><span class="tag">Closed testing</span> On Google Play, for invited testers.</p>
+</div>
+</header>
+<main class="wrap">
 
-<h1>Brakken</h1>
-<p class="dim">by Pluq Arc</p>
-<p>Brakken is an online team shooter for Android phones. Fight 1 vs 1 or 4 vs 4 in short rounds in a snowy industrial mine,
-with friends in private rooms, in quick online matches, or offline against bots. Talk to your team with voice chat.</p>
-<p>The game is in <b>closed testing</b> on Google Play.</p>
-<h2>Links</h2>
-<ul>
-<li><a href="https://pluqarc.github.io/brakken-privacy.html">Privacy policy</a></li>
-<li><a href="https://pluqarc.github.io/brakken-terms.html">Terms of service</a></li>
-<li><a href="https://pluqarc.github.io/brakken-delete-account.html">Delete your account</a></li>
-</ul>
+<section class="part">
+<h2 class="label">Choose a mode</h2>
+<div class="modes">
+<article class="mode off"><img src="brakken-files/mode-1v1.jpg" alt="A fighter alone in the snow, rifle ready" loading="lazy"><span class="tag">Quick match</span><div><h3>1V1</h3><p>You against one player</p></div></article>
+<article class="mode"><img src="brakken-files/mode-4v4.jpg" alt="Four masked fighters running through the snow past a burning barrel" loading="lazy"><span class="tag">Quick match</span><div><h3 class="paint">4V4</h3><p>Two teams of four, first to 6 rounds</p></div></article>
+<article class="mode off"><img src="brakken-files/mode-room.jpg" alt="Fighters between red containers" loading="lazy"><span class="tag">With friends</span><div><h3>PRIVATE<br> ROOM</h3><p>Make a room, share the code</p></div></article>
+</div>
+</section>
 
-</main></body></html>
+<section class="part round">
+<img class="torn" src="brakken-files/round.jpg" alt="A fighter running out of a big steel pipe" loading="lazy">
+<div>
+<h2 class="label">The round</h2>
+<dl class="rows">
+<dt>Start empty</dt><dd>Everyone begins the round without a gun.</dd>
+<dt>Find a gun</dt><dd>They lie on floors, on roofs, in containers and inside the pipes.</dd>
+<dt>Carry one</dt><dd>Pistol, M4 or shotgun. Take another and yours stays on the ground.</dd>
+<dt>Stay alive</dt><dd>You have one life per round.</dd>
+</dl>
+</div>
+</section>
+
+</main>
+<footer class="foot"><span>Brakken by Pluq Arc</span><nav class="nav" aria-label="Pages"><a href="brakken-privacy.html">Privacy</a><a href="brakken-terms.html">Terms</a><a href="brakken-delete-account.html">Delete account</a></nav></footer>
+</body></html>
